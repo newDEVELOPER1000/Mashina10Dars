@@ -1,0 +1,117 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#1e293b,#0f172a);
+    min-height:100vh;
+    padding:40px;
+    color:white;
+}
+
+/* container */
+
+.container{
+    display:grid;
+    grid-template-columns: repeat(auto-fill,minmax(250px,1fr));
+    gap:25px;
+    margin-bottom:40px;
+}
+
+/* card */
+
+.box{
+    background:#1e293b;
+    border-radius:16px;
+    padding:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+    transition:0.3s;
+}
+
+.box:hover{
+    transform:translateY(-6px);
+}
+
+/* image */
+
+.box img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-top:10px;
+}
+
+/* text */
+
+.box h1{
+    font-size:20px;
+    margin-bottom:6px;
+}
+
+.box p{
+    opacity:0.8;
+    font-size:14px;
+}
+
+/* delete button */
+
+.delete{
+    margin-top:12px;
+    padding:8px 14px;
+    border:none;
+    border-radius:8px;
+    background:#ef4444;
+    color:white;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.delete:hover{
+    background:#dc2626;
+}
+
+/* form */
+
+form{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    background:#1e293b;
+    padding:20px;
+    border-radius:14px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+}
+
+form input{
+    flex:1 1 180px;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    background:#0f172a;
+    color:white;
+}
+
+form input::placeholder{
+    color:#94a3b8;
+}
+
+/* add button */
+
+.getcars{
+    padding:10px 20px;
+    border:none;
+    border-radius:8px;
+    background:#22c55e;
+    color:white;
+    cursor:pointer;
+    transition:0.2s;
+}
+
+.getcars:hover{
+    background:#16a34a;
+}
