@@ -1,0 +1,2 @@
+# Mashina10Dars
+yaxshi
